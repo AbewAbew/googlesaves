@@ -1,0 +1,7 @@
+.vds-warn { color: var(--text-warning); }
+.vds-list { margin: 0.5em 0; }
+.vds-list ul { max-height: 30vh; overflow: auto; margin: 0.4em 0; user-select: text; }
+.vds-list li { overflow-wrap: anywhere; }
+.vds-qr { display: block; margin: 0 auto; width: min(100%, 380px); image-rendering: pixelated; }
+.vds-search { width: 100%; }
+.vds-log { max-height: 60vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; font-size: var(--font-ui-smaller); }

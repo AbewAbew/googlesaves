@@ -1,0 +1,23 @@
+{
+  "name": "vault-drive-sync",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Safe two-way sync between an Obsidian vault and a Google Drive folder",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "build": "npm run check && npm test && node esbuild.config.mjs",
+    "install-vault": "npm run build && node scripts/install.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}

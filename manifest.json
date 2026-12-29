@@ -1,0 +1,9 @@
+{
+  "id": "vault-drive-sync",
+  "name": "Vault Drive Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.7",
+  "description": "Safe two-way sync between your vault and a Google Drive folder. Deletions stay deleted, and anything removed or replaced can be recovered.",
+  "author": "AbewAbew",
+  "isDesktopOnly": false
+}
